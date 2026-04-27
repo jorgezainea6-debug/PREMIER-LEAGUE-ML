@@ -1074,7 +1074,7 @@ function buildApiHostCandidates() {
     pushCandidate(window.PREMIER_API_BASE_URL);
     pushCandidate(window.API_BASE_URL);
     if (window.location?.hostname) {
-        pushCandidate(`http://${window.location.hostname}:8001`);
+       // pushCandidate(`http://${window.location.hostname}:8001`);
     }
     DEFAULT_API_HOSTS.forEach(pushCandidate);
     return candidates;
