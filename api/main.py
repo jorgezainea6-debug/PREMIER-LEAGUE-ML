@@ -68,6 +68,7 @@ app.add_middleware(
         "http://localhost:8001",
         "http://127.0.0.1:8001",
         "null",
+    	"https://premierleagueml.netlify.app",
     ],
     allow_origin_regex=(
         r"^https?://("
